@@ -1,5 +1,6 @@
 from storage import save_json
 
+
 def normalize_users(raw_records: list[dict]) -> list[dict[str, str]]:
     normalized_records = []
 

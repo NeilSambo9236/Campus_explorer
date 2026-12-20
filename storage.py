@@ -1,6 +1,7 @@
 import json
 
+
 def save_json(records, path):
-    #creates the output.json text file
+    # creates the output.json text file
     with open(path, "w", encoding="utf-8") as file:
         json.dump(records, file, indent=2)
