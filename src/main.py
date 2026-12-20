@@ -1,5 +1,6 @@
-from api_client import fetch_users
+from api_client import fetch_users  
 from services import normalize_users, filter_users
+from storage import save_json
 
 
 def run_cli(users: list[dict[str, str]]) -> list[dict[str, str]]:
@@ -20,15 +21,6 @@ def run_cli(users: list[dict[str, str]]) -> list[dict[str, str]]:
     for user in matches:
         print(f"- {user['name']} ({user['city']}) | {user['email']}")
 
-    # choice = input("\nSave results to JSON? (y/n): ").strip().lower()
-    # if choice == "y":
-    #     path = input("Outpit path [output/results.json]: ").strip()
-    #     try:
-    #         save_json(matches, path)
-    #         print(f"Saved sucessfully to {path}")
-    #     except Exception as err:
-    #         print(f"Saved sucessfully to {path}")
-
 
 def main():
     # Get raw data
@@ -37,7 +29,11 @@ def main():
     # Normalize the data
     users = normalize_users(raw_records)
 
-    run_cli(users)
+
+   
+
+
+
 
 
 if __name__ == "__main__":
