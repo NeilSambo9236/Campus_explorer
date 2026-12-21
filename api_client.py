@@ -6,17 +6,18 @@ from config import URL
 
 def fetch_users() -> list[dict[str, Any]]:
     attempts = 3
-
-    for attempt in range(attempts):  # Retry up to 3 times
+    
+    # Retry up to 3 times
+    for attempt in range(attempts): 
         try:
             response = requests.get(URL, timeout=10)
-            response.raise_for_status()  # Raise an exception for HTTP errors
-            return response.json()  # Return the JSON data if successful
+            response.raise_for_status() 
+            return response.json() 
 
         except requests.exceptions.RequestException as request_error:
             print(f"Attempt {attempt + 1} failed: {request_error}")
 
-            if attempt == 2:  # If it's the last attempt, raise the exception
+            if attempt == 2:
                 raise
 
     print("Failed to retrieve data after multiple attempts.")

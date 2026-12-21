@@ -70,8 +70,8 @@ def main():
             save_json(records, path)
             print(f"\nResults saved to {path}")
 
-        except OSError as e:
-            print(f"\nError saving results to {path}: {e}")
+        except OSError as export_error:
+            print(f"\nError saving results to {path}: {export_error}")
             not_saved_message()
 
     else:
