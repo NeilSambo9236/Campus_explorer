@@ -8,11 +8,13 @@ def normalize_users(raw_records: list[dict]) -> list[dict[str, str]]:
         address = record.get("address")
         company = record.get("company")
 
-        if address is None:
-            record["address"] = {}
+        if address is None or address == {}:
+            address = {"city": "Unknown"}  # Provide a default value for missing address
+           
 
-        if company is None:
-            record["company"] = {}
+        if company is None or company == {}:
+            company = {"name": "Unknown"}  # Provide a default value for missing company
+            
 
         # Handles missing values and None values by providing default values
         normalized_record = {

@@ -35,7 +35,7 @@ def run_cli(users: list[dict[str, str]]) -> list[dict[str, str]]:
     
     for user in matches:
         print(
-            f"ID: {user['id']:<10} | "
+            f"ID: {user['id']:<5} | "
             f"Name: {user['name']:<25} | "
             f"Email: {user['email']:<25} | "
             f"City: {user['city']:<20} | "
