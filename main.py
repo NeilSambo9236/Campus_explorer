@@ -3,6 +3,10 @@ from services import normalize_users, filter_users
 from storage import save_json
 
 
+def not_saved_message() -> None:
+    print("Results not saved to JSON file.")
+
+
 def get_user_input(prompt: str) -> str:
     while True:
         user_input = input(prompt).strip().lower()
@@ -56,21 +60,22 @@ def main():
     records, convert_to_json_choice = run_cli(users)
 
     if convert_to_json_choice is None:
+        not_saved_message()
         return
 
     if convert_to_json_choice == "y":
         path = "output/results.json"
-
-        # Save the results to a JSON file
+        
         try:
             save_json(records, path)
-            print(f"Saved successfully to {path}")
-
-        except OSError as export_error:
-            print(f"Error saving to {path}: {export_error}")
+            print(f"\nResults saved to {path}")
+            
+        except OSError as e:
+            print(f"\nError saving results to {path}: {e}")
+            not_saved_message()
 
     else:
-        print("Results not saved to JSON file.")
+        not_saved_message()
 
 
 if __name__ == "__main__":
