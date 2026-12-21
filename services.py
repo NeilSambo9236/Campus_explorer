@@ -86,15 +86,3 @@ def filter_users(
 
     return filtered_records
 
-
-# def save_json(records, path):
-#     choice = input("\nSave results to JSON? (y/n): ").strip().lower()
-#     if choice == "y":
-#         path = ( input("Output path [output/results.json]: ").strip()
-#         or "output/results.json"
-#         )
-#         try:
-#             save_json(matches, path)
-#             print(f"Saved sucessfully to {path}")
-#         except Exception as err:
-#             print(f"Error saving to {path}: {err}")
