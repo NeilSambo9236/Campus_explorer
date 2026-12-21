@@ -32,7 +32,7 @@ def run_cli(users: list[dict[str, str]]) -> list[dict[str, str]]:
     print(
         f"\nFound {len(matches)} {'record' if len(matches) == 1 else 'records'} related to your search criteria: "
     )
-    
+
     for user in matches:
         print(
             f"ID: {user['id']:<10} | "
@@ -65,11 +65,11 @@ def main():
 
     if convert_to_json_choice == "y":
         path = "output/results.json"
-        
+
         try:
             save_json(records, path)
             print(f"\nResults saved to {path}")
-            
+
         except OSError as e:
             print(f"\nError saving results to {path}: {e}")
             not_saved_message()
