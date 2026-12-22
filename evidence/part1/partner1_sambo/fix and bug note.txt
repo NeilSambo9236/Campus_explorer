@@ -1,0 +1,10 @@
+Problem:
+"city" key is inside a dictionary, so .get() should also go through the dictionary it is in called "address." 
+Additionally, they do not check whether a value is None or not. 
+So if a value is called None, the program will also put None instead of "Unknown."
+
+Fix: 
+I first checked "address" and "company" dictionaries if they are None or empty({}). 
+If they are, make the value to a needed key to be "Unknown" already. 
+Now, in the normalized records dictionary, all of the needed values are checked if they are None or not. 
+All of these process are used to make sure that null or empty values are handled.

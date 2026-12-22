@@ -1,0 +1,5 @@
+From `main.py`, the program calls `fetch_users()` in `api_client.py`, which gets the raw data. 
+Then, the data gets normalized and filtered in `services.py`. 
+After that, the data is ready for the CLI and search mechanism. 
+Lastly, when the user wants to have a JSON file of what they searched, 
+the data gets transferred to the `save_json()` function in `storage.py` and can be seen in the output folder.

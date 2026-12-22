@@ -1,6 +1,3 @@
-from storage import save_json
-
-
 def normalize_users(raw_records: list[dict]) -> list[dict[str, str]]:
     normalized_records = []
 
@@ -9,11 +6,13 @@ def normalize_users(raw_records: list[dict]) -> list[dict[str, str]]:
         company = record.get("company")
 
         if address is None or address == {}:
-            address = {"city": "Unknown"}  # Provide a default value for missing address
+            # Provide a default value for missing address
+            address = {"city": "Unknown"} 
            
 
         if company is None or company == {}:
-            company = {"name": "Unknown"}  # Provide a default value for missing company
+            # Provide a default value for missing company
+            company = {"name": "Unknown"} 
             
 
         # Handles missing values and None values by providing default values
