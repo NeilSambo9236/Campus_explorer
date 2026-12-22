@@ -1,0 +1,9 @@
+The first thing I did was creating the .venv, installing the necessary packages, and the project folder structure. 
+After that, I inspected the JSONPlaceholder website. 
+After inspecting, I created the function in `api_client.py` called `fetch_users()` to get the raw data. After this, 
+I made functions such as `normalize_users()`, `search_users()`, and `filter_users()` in `services.py` to filter the data. 
+I made the CLI look more clean, by printing friendly and introductory sentences, changed the format of printing the results to be tabular, 
+and made it modular by putting `get_user_input()` and `not_saved_message()` functions. 
+I then made the `save_json()` function in `storage.py` then added an option to save to JSON or not. 
+Note that all of these functions and .py files are called via `main.py.` 
+Lastly, I made more changes that can be seen in the project's commit history.
