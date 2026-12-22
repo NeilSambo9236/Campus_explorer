@@ -1,0 +1,51 @@
+[33mcommit bcc71672ae573bad5411a7000f73590f641713f2[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Merge: bf949d0 9d8602e
+Author: Improgo Aaron <skyscraperfin@gmail.com>
+Date:   Mon Dec 21 19:35:07 2026 +0800
+
+    Keep Sambo's changes in api_client.py
+
+[33mcommit bf949d07e3ef29cecea388f731860727dffc9ef8[m
+Author: Improgo Aaron <skyscraperfin@gmail.com>
+Date:   Mon Dec 21 19:30:32 2026 +0800
+
+     added contents to README.MD
+    changed the api_client.py if attempt under except
+    changed normalize_users function bug fix chnage on if address and if company statements
+    added test_service.py contents
+
+[33mcommit 9d8602e7dc7518346dd49df057cf3f5e631404fc[m
+Author: NeilSambo9236 <neiladriel.sambo@gmail.com>
+Date:   Mon Dec 21 18:31:01 2026 +0800
+
+    Changed some variable names for readability and edited comments
+
+[33mcommit c544f8505843ab75fb4694aa87ed65d02ff0137a[m
+Author: NeilSambo9236 <neiladriel.sambo@gmail.com>
+Date:   Mon Dec 21 16:19:08 2026 +0800
+
+    Used ruff format
+
+[33mcommit 360f8fdae2a2743b8910103c6c512ae1f5b3bc57[m
+Author: NeilSambo9236 <neiladriel.sambo@gmail.com>
+Date:   Mon Dec 21 16:18:01 2026 +0800
+
+    Added a to print not saved JSON file to reduce redundancy
+
+[33mcommit e308d447b9875236da6625fd9224eebfece6c4db[m
+Author: NeilSambo9236 <neiladriel.sambo@gmail.com>
+Date:   Sun Dec 20 22:18:56 2026 +0800
+
+    Improved the CLI, removed src folder, tested the program, updated def main in main.py, and connected the CLI output to storage.py to convert the output to a JSON file
+
+[33mcommit 2eb65b9f6ce18c9b1eeb97e98acfddb1f849144d[m
+Author: Improgo Aaron <skyscraperfin@gmail.com>
+Date:   Sun Dec 20 21:25:09 2026 +0800
+
+    Changed src/main.py, save_json function is in services.py but with comments only | modified storage.py
+
+[33mcommit 382ed03181fe586157fcf77e9a7a91a61715c97f[m
+Author: NeilSambo9236 <neiladriel.sambo@gmail.com>
+Date:   Sun Dec 20 20:24:55 2026 +0800
+
+    Initial project structure

@@ -1,0 +1,15 @@
+How the code works
+
+api_client.py 
+
+def fetch_users()
+	This imports requests and configure.py to import the URL, if there is 
+no internet the program would raise an exception but returns the response if the api call is successful.
+
+def filter_users()
+	This function gathers the whole user list of dictionaries and parameters that accept strings like search_text and city. if both the search text and city from the user input is provided then it will filter that results provided by the user being able to input both. And cases if only search_text provided or city only provided.
+	If none is entered and only enter then it will return the whole list of dictionaries.
+
+def save_json()
+	This creates the output json file and dumps the data saved.
+

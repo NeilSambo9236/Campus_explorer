@@ -1,0 +1,4 @@
+Previously, the code was 
+matches = filter_users("Manila")
+	this caused an error due to the filter_users() needing the search_text and the specific variable in the dictionary.
+i fixed it just by adding search_text= and city= on their respective parameters.

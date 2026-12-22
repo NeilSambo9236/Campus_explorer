@@ -1,0 +1,10 @@
+Name: Aaron Improgo                        Student No.: 2025-00341-SR-0
+Section: BSIT 2-4                    Pair Name: AIRFLOW (Improgo & Sambo)
+Date: December 21, 2026
+
+Contribution Summary:
+	The files i built in the campus_explorer are the (fixtures folder and contents inside of it), i helped the foundation code of function run_cli and the base format while sambo added changes and made the output much more cleaner, 	
+	i was involved earlier more in the organizing of the folder structure and formatting the README.md file, i also oversaw neil's projects sambo's project, deleting src files that sambo made to strictly fit the criteria provided by the rules and the evidence folder,
+	I also debugged and coded for test_services.py and checking if the offline program works. and it was my terminal that i used for the evidences in the terminal_screenshots folder.
+
+Signature: ___________________________

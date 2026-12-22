@@ -1,0 +1,2 @@
+	(IMPROGO)The json structure .jpeg provided shows a sample based off of the url, showing that "id", "email" and "name" are the main variables 	while the "address" is a nested dictionary  alongside "company" dictionary 
+	(SAMBO)This structure organize each broader topic into much more specific data. For example "address" is a broad term with a bunch of variables, this goes alongside the company because there different variables that differentiate what address and company you are in.
