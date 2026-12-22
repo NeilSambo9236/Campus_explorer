@@ -18,6 +18,8 @@ def get_user_input(prompt: str) -> str:
 
 
 def run_cli(users: list[dict[str, str]]) -> list[dict[str, str]]:
+    print("\nWelcome to the Campus Explorer!\n")
+    
     # Get user input
     search_text = input("Enter name or keyword(press Enter to see all): ").strip()
     city = input("Enter city(press Enter to see all): ").strip()
